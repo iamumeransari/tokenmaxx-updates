@@ -3,6 +3,27 @@
     <channel>
         <title>Tokenmaxx</title>
         <item>
+            <title>1.0.0 beta 24</title>
+            <pubDate>Tue, 29 Dec 2026 21:33:52 +0500</pubDate>
+            <sparkle:version>89024</sparkle:version>
+            <sparkle:shortVersionString>1.0.0 beta 24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Claude accounts now show Claude's own logo.
+- Point at a day in Tokens and the number runs to it.
+- Tokens now include Codex as well as Claude Code.
+- The list of accounts in Settings grows and shrinks smoothly.
+]]></description>
+            <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx-1.0.0-beta-24.dmg" length="29654528" type="application/octet-stream" sparkle:edSignature="42ZoKv7xtVYuNinn9hlT+Uhtph65aXgOiQ16g+sAW0y/t8vzytL/dP7m0ClYMTh+aS28wGGsU3ldfGdxF9XXBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89024-89023.delta" sparkle:deltaFrom="89023" length="238614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="htgAusrsT72DvBqDyGqJhbdyvR3m9qdgS//bdeWYiqiA4T7Fwb2BG+cGjIis+XMHY4pVEOisy21m6XSrVFBiDA=="/>
+                <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89024-89020.delta" sparkle:deltaFrom="89020" length="259966" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CeCMeDtkWvJw8+5OSTZLhg31PdXDPAvXwzfooN+7fTRvZhmd4EoabiiQacJFM5N/OzqgNKsKmKdIfTi2SGYCAQ=="/>
+                <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89024-89019.delta" sparkle:deltaFrom="89019" length="1049534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xKVmSxjyD+p6FgJlCpHVa51AGv5JQmhj+Qy/qEARKqVT4qoaJ/1gH+UKQaCR4R3RJNSVz0PRdb6yqiN7hcVPCw=="/>
+                <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89024-89018.delta" sparkle:deltaFrom="89018" length="1058394" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y8W/dNHtgoE/QUv0ay+72n9MhXQ2CnQZt5sxt94S6mrH3mk8YOlvfjK8V4cagAUxvYJJlVicpu9G6z50QBfQAQ=="/>
+                <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89024-89017.delta" sparkle:deltaFrom="89017" length="1059246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ll2fiUD9dF05kZybQdr7odThdNIhX3i+RNFRfJnSLJz2vPBM80Wm1DYi9rmBFXRyu6D1QHRqisMWtDNlpfPFAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.0 beta 23</title>
             <pubDate>Tue, 29 Dec 2026 20:24:27 +0500</pubDate>
             <sparkle:version>89023</sparkle:version>
@@ -39,21 +60,6 @@
                 <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89020-89017.delta" sparkle:deltaFrom="89017" length="968918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+DtYjMnOIZcXXem1lOvqacQOdhT0jjPJ4OHxbRxEPPfwVjppXwqTUZiXwh3MAkA51tdNcEp+cLnuP+l2diNXDQ=="/>
                 <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89020-89016.delta" sparkle:deltaFrom="89016" length="988862" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+eE0KTsWCMWNXdGu9Qel8S86+PFTmFQdOUjpfgzwCxdPRi0O29O6eLJAtBcoxQa8XZ4OdJNmF23eXf4ZTWCDAA=="/>
                 <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89020-89015.delta" sparkle:deltaFrom="89015" length="1079722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b4HTmplqorFNuiIOxLzewr9v2dfC506doP44wgotK3GE7/TUg2aIOp18W+xxXsAt9LThsLBDJ+bahpmk+okBCw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.0 beta 19</title>
-            <pubDate>Tue, 29 Dec 2026 15:14:22 +0500</pubDate>
-            <sparkle:version>89019</sparkle:version>
-            <sparkle:shortVersionString>1.0.0 beta 19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx-1.0.0-beta-19.dmg" length="28957184" type="application/octet-stream" sparkle:edSignature="sXgJfeTfX10ySEmPB65AbbCrOL6us0Lgy59yNlxJv1TQd12qUjRddBcoTOxi3pktX9tbhYvbHWq2PZf0SOacBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89019-89018.delta" sparkle:deltaFrom="89018" length="123606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OOxIm0ghgfl5j2g3h/6zrxpE0bMxPX/nrljFhvxu01SPptCu/rWxno3b8cSlMzB/wYjbODfDhtcmibuEZTPGDw=="/>
-                <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89019-89017.delta" sparkle:deltaFrom="89017" length="136370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/Xj1ic+lvta62RY3KQwzqaneXD8Me1qOKkps/P5O+1wy6CXwoohTNH6sTlIUAiLsxT1O2jPGD7TrlzMwPe1+Cw=="/>
-                <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89019-89016.delta" sparkle:deltaFrom="89016" length="175238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jLiIuGjxOmolhqWiYrtWj9cq6MzRV46Ist6zV+Ue/hNGZVSO5840ZPyahdFHWRhWwwOjrtX0IYAGPvOtxAV/CQ=="/>
-                <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89019-89015.delta" sparkle:deltaFrom="89015" length="280454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b/hKNJr0FAKdc9rg1WbK7SlFCeavnon4XzMsGSto6i00O1DD5sHZN5LxC1e8Uwe7xj/pUG12VNx4yF2eRviLAA=="/>
             </sparkle:deltas>
         </item>
     </channel>
