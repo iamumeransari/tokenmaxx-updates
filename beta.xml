@@ -1,0 +1,27 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Tokenmaxx</title>
+        <item>
+            <title>1.0.0 beta 16</title>
+            <pubDate>Tue, 29 Dec 2026 14:39:51 +0500</pubDate>
+            <sparkle:version>89016</sparkle:version>
+            <sparkle:shortVersionString>1.0.0 beta 16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx-1.0.0-beta-16.dmg" length="28953088" type="application/octet-stream" sparkle:edSignature="YxN903wgHwtu4VS5eE4+IX6fAQhO24BST+cvrF9mSAN8jA2m2tJbbjfouo6iwGX3jw8lyvjONQ/hVBu3vJPAAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx89016-89015.delta" sparkle:deltaFrom="89015" length="283174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="978928" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AtSD6ECGcEEdsGcvMhRkO1FLiPWAygDt9FS1QrM2jobYNCnQIieEKppS6NCbqiEcGMVFIKyR8F9IxOqjTuZJBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.0 beta 15</title>
+            <pubDate>Tue, 29 Dec 2026 14:23:46 +0500</pubDate>
+            <sparkle:version>89015</sparkle:version>
+            <sparkle:shortVersionString>1.0.0 beta 15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/iamumeransari/tokenmaxx-updates/releases/download/downloads/Tokenmaxx-1.0.0-beta-15.dmg" length="28939776" type="application/octet-stream" sparkle:edSignature="Hsfl1NZ8d+kZjh1KbTxA4nyJTSmfVAIRMJTPYFuXdXX+QQo4pm9pe5/rdhQlGpFvnwILbnw7exZLDSnBGvy/Dw=="/>
+        </item>
+    </channel>
+</rss>
